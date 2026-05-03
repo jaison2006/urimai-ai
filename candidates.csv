@@ -1,0 +1,108 @@
+name,age,state,party,status,criminal_cases,election_type
+Mamata Banerjee,69,West Bengal,TMC,Contesting,0,local
+Suvendu Adhikari,53,West Bengal,BJP,Contesting,0,local
+Adhir Ranjan Chowdhury,68,West Bengal,INC,Contesting,1,local
+Firhad Hakim,64,West Bengal,TMC,Contesting,0,local
+Rupa Ganguly,58,West Bengal,BJP,Contesting,0,local
+Swapan Dasgupta,70,West Bengal,BJP,Contesting,0,local
+Jakir Hossain,48,West Bengal,TMC,Contesting,1,local
+Shashi Panja,52,West Bengal,TMC,Contesting,0,local
+Sekh Sajid,40,West Bengal,RSMP,Accepted,0,local
+Kartick Chandra Pal,45,West Bengal,Independent,Accepted,0,local
+
+R. Aravamuthan,66,Tamil Nadu,Independent,Contesting,0,lok
+Vijayamoorthi E,30,Tamil Nadu,Independent,Contesting,0,lok
+K. Annamalai,40,Tamil Nadu,BJP,Contesting,0,lok
+Udhayanidhi Stalin,46,Tamil Nadu,DMK,Contesting,0,lok
+T.T.V. Dhinakaran,60,Tamil Nadu,AMMK,Contesting,2,lok
+Edappadi K. Palaniswami,71,Tamil Nadu,AIADMK,Contesting,0,lok
+O. Panneerselvam,73,Tamil Nadu,AIADMK,Contesting,0,lok
+Kanimozhi Karunanidhi,56,Tamil Nadu,DMK,Contesting,0,lok
+Dayanidhi Maran,57,Tamil Nadu,DMK,Contesting,0,lok
+Dr. Tamilisai Soundararajan,63,Tamil Nadu,BJP,Contesting,0,lok
+
+Avinash Manglam,38,Bihar,RJD,Elected,1,local
+Madhav Anand,43,Bihar,RLM,Winner,0,local
+Shankar Prasad,58,Bihar,RJD,Winner,2,local
+Anita Devi Mahto,47,Bihar,RJD,Winner,1,local
+Nitish Kumar,74,Bihar,JD(U),Contesting,0,lok
+Tejashwi Yadav,35,Bihar,RJD,Contesting,1,lok
+Chirag Paswan,42,Bihar,LJP,Contesting,0,lok
+Narendra Kumar,50,Bihar,IIP,Contesting,0,local
+Tanisha Bharti,34,Bihar,IIP,Contesting,0,local
+Indrajeet Gupta,55,Bihar,IIP,Winner,0,local
+
+Bhaba Ranjan Reang,45,Tripura,INC,Contesting,0,local
+Swapan Kumar Chakma,50,Tripura,INC,Contesting,0,local
+Umasankar Reang,42,Tripura,INC,Contesting,0,local
+Ramanjay Reang,48,Tripura,BJP,Contesting,0,local
+Rabindra Reang,46,Tripura,CPI(M),Contesting,1,local
+Babul Debnath,44,Tripura,BJP,Contesting,0,local
+Arjun Roy,52,Tripura,BJP,Contesting,0,local
+Jatibrata Deb,49,Tripura,CPI(M),Contesting,0,local
+Manju Rani Sarkar,39,Tripura,INC,Contesting,0,local
+Sailendra Nath,60,Tripura,CPI(M),Contesting,1,local
+
+Jitender Mahajan,55,Delhi,BJP,Winner,0,local
+Arvind Kejriwal,56,Delhi,AAP,Contesting,0,local
+Atishi Marlena,43,Delhi,AAP,Contesting,0,local
+Manoj Tiwari,53,Delhi,BJP,Contesting,0,lok
+Ramesh Bidhuri,61,Delhi,BJP,Contesting,1,lok
+Gopal Rai,50,Delhi,AAP,Contesting,0,local
+Saurabh Bharadwaj,45,Delhi,AAP,Contesting,0,local
+Sarita Singh,40,Delhi,AAP,Contesting,0,local
+Vijender Gupta,60,Delhi,BJP,Contesting,0,local
+Alka Lamba,48,Delhi,INC,Contesting,0,local
+
+Addanki Dayakar,54,Telangana,INC,Elected,0,local
+K. Chandrashekar Rao,71,Telangana,BRS,Contesting,0,lok
+Revanth Reddy,55,Telangana,INC,Contesting,1,lok
+Bandi Sanjay Kumar,52,Telangana,BJP,Contesting,0,lok
+Pawan Kalyan,53,Andhra Pradesh,JSP,Contesting,0,lok
+Y.S. Jagan Mohan Reddy,52,Andhra Pradesh,YSRCP,Contesting,2,lok
+N. Chandrababu Naidu,74,Andhra Pradesh,TDP,Contesting,0,lok
+K. Kavitha,46,Telangana,BRS,Contesting,0,lok
+Himanta Biswa Sarma,55,Assam,BJP,Contesting,0,lok
+Sarbananda Sonowal,62,Assam,BJP,Contesting,0,lok
+
+Rahul Gandhi,54,Kerala,INC,Contesting,0,lok
+Narendra Modi,75,Gujarat,BJP,Contesting,0,lok
+Amit Shah,61,Gujarat,BJP,Contesting,0,lok
+Yogi Adityanath,54,UP,BJP,Contesting,0,lok
+Akhilesh Yadav,52,UP,SP,Contesting,1,lok
+Mayawati,69,UP,BSP,Contesting,0,lok
+Shivraj Singh Chouhan,66,MP,BJP,Contesting,0,lok
+Kamal Nath,78,MP,INC,Contesting,1,lok
+Ashok Gehlot,74,Rajasthan,INC,Contesting,0,lok
+Vasundhara Raje,72,Rajasthan,BJP,Contesting,0,lok
+Devendra Fadnavis,54,Maharashtra,BJP,Contesting,0,lok
+Uddhav Thackeray,64,Maharashtra,SS,Contesting,0,lok
+Sharad Pawar,85,Maharashtra,NCP,Contesting,0,lok
+Ajit Pawar,65,Maharashtra,NCP,Contesting,0,lok
+Eknath Shinde,61,Maharashtra,SS,Contesting,0,lok
+Naveen Patnaik,79,Odisha,BJD,Contesting,0,lok
+Hemant Soren,49,Jharkhand,JMM,Contesting,1,lok
+Babulal Marandi,67,Jharkhand,BJP,Contesting,0,lok
+Pinarayi Vijayan,79,Kerala,CPI(M),Contesting,0,lok
+
+K. Surendran,56,Kerala,BJP,Contesting,1,lok
+Siddaramaiah,76,Karnataka,INC,Contesting,0,lok
+B.S. Yediyurappa,83,Karnataka,BJP,Contesting,1,lok
+D.K. Shivakumar,63,Karnataka,INC,Contesting,1,lok
+Basavaraj Bommai,64,Karnataka,BJP,Contesting,0,lok
+Bhupesh Baghel,64,Chhattisgarh,INC,Contesting,0,lok
+Raman Singh,72,Chhattisgarh,BJP,Contesting,0,lok
+Manik Saha,72,Tripura,BJP,Contesting,0,lok
+Conrad Sangma,46,Meghalaya,NPP,Contesting,0,lok
+Neiphiu Rio,74,Nagaland,NDPP,Contesting,0,lok
+Zoramthanga,80,Mizoram,MNF,Contesting,0,lok
+Lalduhoma,74,Mizoram,ZPM,Contesting,0,lok
+Prem Singh Tamang,56,Sikkim,SKM,Contesting,0,lok
+Arjun Munda,56,Jharkhand,BJP,Contesting,0,lok
+Smriti Irani,49,UP,BJP,Contesting,0,lok
+Rajnath Singh,74,UP,BJP,Contesting,0,lok
+Mallikarjun Kharge,84,Karnataka,INC,Contesting,0,lok
+
+S. Jaishankar,71,Delhi,BJP,Rajya Sabha,0,rajya
+Piyush Goyal,61,Maharashtra,BJP,Rajya Sabha,0,rajya
+Derek O'Brien,64,West Bengal,TMC,Rajya Sabha,0,rajya

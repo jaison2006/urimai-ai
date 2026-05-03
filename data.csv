@@ -1,0 +1,106 @@
+text,label
+my name missing in voter list,name_missing
+name missing in voter list,name_missing
+name not in voter list,name_missing
+my name not in voter list,name_missing
+my name is not in the voter list,name_missing
+my name not found in voter list,name_missing
+voter list does not have my name,name_missing
+my voter name is missing,name_missing
+name removed from voter list,name_missing
+my name got deleted from voter list,name_missing
+how to add my name to voter list,name_missing
+how to include my name in voter list,name_missing
+how to check if my name is in voter list,name_missing
+check my name in electoral roll,name_missing
+electoral roll name not found,name_missing
+i cant find my name in voter list,name_missing
+cant find my name in voter list,name_missing
+why is my name not in voter list,name_missing
+fix missing name in voter list,name_missing
+form 6 for name addition,name_missing
+apply form 6 for name addition,name_missing
+name spelling wrong in voter list,name_missing
+correction in voter list name,name_missing
+update name in voter list,name_missing
+someone already voted for me,vote_issue
+vote already cast,vote_issue
+my vote already cast,vote_issue
+someone cast my vote,vote_issue
+my vote used by someone else,vote_issue
+duplicate vote issue,vote_issue
+vote fraud happened,vote_issue
+what to do if vote already cast,vote_issue
+how to report vote fraud,vote_issue
+tendered vote what is it,vote_issue
+how to get tendered vote,vote_issue
+complaint for vote already cast,vote_issue
+someone voted in my name,vote_issue
+my vote is gone,vote_issue
+how to apply voter id,apply_voter
+apply voter id online,apply_voter
+how to register voter id,apply_voter
+new voter registration,apply_voter
+register as voter,apply_voter
+how to get voter id,apply_voter
+steps to apply voter id,apply_voter
+nvsp registration process,apply_voter
+form 6 registration,apply_voter
+how to fill form 6,apply_voter
+apply voter id india,apply_voter
+voter id application steps,apply_voter
+how to enroll as voter,apply_voter
+how to add myself as voter,apply_voter
+register for election voter list,apply_voter
+how to correct voter id,update_voter
+update voter id details,update_voter
+edit voter id info,update_voter
+change address in voter id,update_voter
+address change voter id,update_voter
+name correction voter id,update_voter
+dob correction voter id,update_voter
+form 8 correction,update_voter
+how to update electoral details,update_voter
+what to carry for voting,checklist
+voting checklist,checklist
+things to bring on voting day,checklist
+what should i take to polling booth,checklist
+documents required for voting,checklist
+id proof for voting,checklist
+can i vote without voter id,checklist
+alternate id for voting,checklist
+what not to carry to polling booth,checklist
+mobile allowed in polling booth,checklist
+rules on voting day,checklist
+show candidates,candidates
+who are candidates,candidates
+candidates in my area,candidates
+list of candidates,candidates
+candidate details,candidates
+who is contesting election,candidates
+local candidates list,candidates
+election candidates near me,candidates
+show candidate info,candidates
+candidate list for my constituency,candidates
+where is my polling booth,booth
+find polling booth,booth
+polling station location,booth
+booth location near me,booth
+how to find polling station,booth
+polling booth address,booth
+where should i vote,booth
+booth finder,booth
+how election works,election_info
+explain election process,election_info
+steps in election,election_info
+what is voting process,election_info
+how voting happens,election_info
+election stages,election_info
+registration to results process,election_info
+campaign to counting process,election_info
+how elections are conducted,election_info
+i want help,unknown
+help me,unknown
+what can you do,unknown
+i dont know what to ask,unknown
+guide me,unknown
